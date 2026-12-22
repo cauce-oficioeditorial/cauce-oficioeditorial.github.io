@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cauce · Oficio editorial</title>
+<meta name="description" content="Desde el Río de la Plata, damos cauce a tus palabras. Corrección, edición e informes de lectura.">
+<link rel="icon" href="marca/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="marca/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="marca/favicon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="marca/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500;1,6..72,600&amp;family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+html{--serif:Newsreader,Georgia,serif;scroll-behavior:smooth;scroll-padding-top:118px}
+body{margin:0;background:#FCF8F1;color:#20242B;font:17px/1.7 Lato,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#0D4C77}a:hover{color:#C0603A}
+a:focus-visible,button:focus-visible{outline:3px solid #C0603A;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<meta name="theme-color" content="#0A3552">
+<link rel="manifest" href="marca/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Cauce · Oficio editorial">
+<meta property="og:title" content="Cauce · Oficio editorial">
+<meta property="og:description" content="Desde el Río de la Plata, damos cauce a tus palabras. Corrección, edición e informes de lectura.">
+<meta property="og:image" content="/marca/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sello de Cauce · Oficio editorial">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+img{max-width:100%}
+#hilo{display:none}
+@media(min-width:900px){#hilo{display:block}}
+#hilo-linea{position:fixed;top:0;bottom:0;width:1px;background:#fff;mix-blend-mode:difference;opacity:.3;z-index:5;pointer-events:none}
+#hilo svg{position:fixed;top:0;z-index:5;pointer-events:none;overflow:visible}
+.sello-inicio{display:none}
+@media(min-width:1000px){.sello-inicio{display:block}}
+
+#btn-menu{display:none}
+.corte-movil{display:inline}
+@media(max-width:860px){
+  #barra-contacto{font-size:13px!important}
+  #barra-contacto>div{display:grid!important;grid-template-columns:1fr auto;align-items:center;gap:7px 16px!important;padding-top:8px!important;padding-bottom:8px!important}
+  #barra-contacto>div>div:first-child{display:contents!important}
+  #barra-contacto>div>div:first-child>a:first-child{grid-column:1/-1}
+  #barra-contacto svg{width:16px;height:16px}
+  #nav{overflow:visible!important;height:60px!important}
+  #nav img{height:40px!important}
+  #btn-menu{display:flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-right:-10px;padding:10px;background:none;border:0;cursor:pointer}
+  #btn-menu span{display:block;height:2px;background:#0D4C77;transition:transform .2s,opacity .2s}
+  #btn-menu[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  #btn-menu[aria-expanded="true"] span:nth-child(2){opacity:0}
+  #btn-menu[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  #menu-links{display:none!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0!important;background:#F5EDDF;border-bottom:1px solid #0D4C77;padding:8px clamp(20px,4vw,40px) 16px;max-height:calc(100vh - 140px);overflow-y:auto;box-shadow:0 12px 24px rgba(10,53,82,.12)}
+  #menu-links.abierto{display:flex!important}
+  #menu-links>a{padding:16px 0!important;font-size:15px!important;border-bottom:1px solid rgba(13,76,119,.18)!important}
+  #menu-links>a:last-child{border-bottom:0!important}
+  .sello-inicio{display:block;width:76px!important;right:20px!important;bottom:20px!important}
+  .inicio-texto{padding-bottom:120px!important}
+  .foto-persona{mix-blend-mode:normal!important;filter:saturate(.7) sepia(.12) contrast(.94)!important}
+  .foto-persona+div{mix-blend-mode:normal!important}
+}
+@supports (-webkit-touch-callout:none){
+  .foto-persona{mix-blend-mode:normal!important;filter:saturate(.7) sepia(.12) contrast(.94)!important}
+  .foto-persona+div{mix-blend-mode:normal!important}
+}
+@media(max-width:600px){.corte-movil{display:block}}
+@media(max-width:860px) and (prefers-reduced-motion:reduce){#btn-menu span{transition:none}}
+.h0:hover{color:#0D4C77 !important;text-decoration:underline !important;text-decoration-color:#C0603A !important}
+.h1:hover{color:#0D4C77 !important;text-decoration:underline !important;text-decoration-color:#C0603A !important}
+.h2:hover{color:#0D4C77 !important;border-bottom-color:#C0603A !important}
+.h3:hover{color:#0D4C77 !important;border-bottom-color:#C0603A !important}
+.h4:hover{color:#0D4C77 !important;border-bottom-color:#C0603A !important}
+.h5:hover{color:#0D4C77 !important;border-bottom-color:#C0603A !important}
+.h6:hover{color:#0D4C77 !important;border-bottom-color:#C0603A !important}
+.h7:hover{background:#A44F2E !important;border-color:#A44F2E !important;color:#FCF8F1 !important}
+.h8:hover{border-color:#FCF8F1 !important;background:rgba(252,248,241,.08) !important;color:#FCF8F1 !important}
+.h9:hover{color:#0A3552 !important}
+.h10:hover{color:#C0603A !important;text-decoration:underline !important}
+.h11:hover{color:#0A3552 !important}
+.h12:hover{color:#C0603A !important;text-decoration:underline !important}
+.h13:hover{color:#0A3552 !important}
+.h14:hover{color:#C0603A !important;text-decoration:underline !important}
+.h15:hover{color:#0A3552 !important}
+.h16:hover{color:#C0603A !important;text-decoration:underline !important}
+.h17:hover{color:#0A3552 !important}
+.h18:hover{color:#C0603A !important;text-decoration:underline !important}
+.h19:hover{color:#0A3552 !important}
+.h20:hover{color:#C0603A !important;text-decoration:underline !important}
+.h21:hover{background:#A44F2E !important;color:#FCF8F1 !important}
+.h22:hover{background:#A44F2E !important;color:#FCF8F1 !important}
+.h23:hover{color:#0D4C77 !important;text-decoration:underline !important}
+.h24:hover{color:#0D4C77 !important;text-decoration:underline !important}
+.h25:hover{color:#0D4C77 !important;text-decoration:underline !important}
+.h26:hover{color:#0D4C77 !important;text-decoration:underline !important}
+.h27:hover{color:#0D4C77 !important;text-decoration:underline !important}
+.h28:hover{color:#FCF8F1 !important;text-decoration-color:#C0603A !important}
+</style>
+</head>
+<body>
+<header id="hdr" style="position:fixed;top:0;left:0;right:0;z-index:20">
+    <div id="barra-contacto" style="background:#FCF8F1;color:#0D4C77;font:400 14px/1 Lato,sans-serif">
+      <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px);padding-top:10px;padding-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap">
+      <div style="display:flex;flex-wrap:wrap;gap:8px 24px">
+        <a class="h0" href="mailto:cauce.oficioeditorial@gmail.com" style="color:#0D4C77;text-decoration:none;display:flex;align-items:center;gap:8px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>cauce.oficioeditorial@gmail.com</a>
+        <a class="h1" href="https://wa.me/5491176755327" target="_blank" rel="noopener" style="color:#0D4C77;text-decoration:none;display:flex;align-items:center;gap:8px"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19z"></path><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2.2-1-1 .9a5 5 0 01-2.6-2.6l.9-1-1-2.2z"></path></svg>+54 11 7675-5327</a>
+      </div>
+      <div style="display:flex;gap:16px">
+        <a href="https://instagram.com/cauce.oficioeditorial" target="_blank" rel="noopener" aria-label="Instagram" style="color:#0D4C77;display:flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8"></circle></svg></a>
+        <a href="https://www.facebook.com/cauce.oficioeditorial" target="_blank" rel="noopener" aria-label="Facebook" style="color:#0D4C77;display:flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
+        <a href="https://www.linkedin.com/company/cauce-oficioeditorial" target="_blank" rel="noopener" aria-label="LinkedIn" style="color:#0D4C77;display:flex"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 016 0v4"></path></svg></a>
+      </div>
+      </div>
+    </div>
+    <div id="barra-menu" style="position:relative;background:#F5EDDF;border-top:1px solid #56734A;border-bottom:1px solid #0D4C77">
+      <nav id="nav" aria-label="Principal" style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px);height:66px;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow-x:auto;white-space:nowrap;scrollbar-width:none">
+      <a href="#top" style="display:flex;align-items:center;text-decoration:none;flex:none"><img src="marca/cauce-horizontal.svg" alt="Cauce · Oficio editorial" style="display:block;height:46px;width:auto"></a>
+      <button type="button" id="btn-menu" aria-controls="menu-links" aria-expanded="false" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <div id="menu-links" style="display:flex;gap:clamp(14px,2.2vw,36px)">
+        <a class="h2" href="#servicios" style="font:700 13px/1 Lato,sans-serif;letter-spacing:clamp(.04em,.6vw,.09em);text-transform:uppercase;color:#0D4C77;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent">Servicios</a>
+        <a class="h3" href="#como" style="font:700 13px/1 Lato,sans-serif;letter-spacing:clamp(.04em,.6vw,.09em);text-transform:uppercase;color:#0D4C77;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent">Cómo trabajamos</a>
+        <a class="h4" href="#que-es" style="font:700 13px/1 Lato,sans-serif;letter-spacing:clamp(.04em,.6vw,.09em);text-transform:uppercase;color:#0D4C77;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent">Qué es Cauce</a>
+        <a class="h5" href="#nosotras" style="font:700 13px/1 Lato,sans-serif;letter-spacing:clamp(.04em,.6vw,.09em);text-transform:uppercase;color:#0D4C77;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent">Nosotras</a>
+        <a class="h6" href="#contacto" style="font:700 13px/1 Lato,sans-serif;letter-spacing:clamp(.04em,.6vw,.09em);text-transform:uppercase;color:#0D4C77;text-decoration:none;padding:6px 0;border-bottom:2px solid transparent">Contacto</a>
+      </div>
+      </nav>
+    </div>
+</header>
+
+<div id="hilo" aria-hidden="true"><div id="hilo-linea"></div><svg width="16" height="800"><path d="M8 0" fill="none" stroke="#1F5DC2" stroke-width="2" stroke-linecap="round"></path></svg></div>
+
+<div id="hdr-esp" aria-hidden="true" style="height:104px"></div>
+<main id="top">
+<section style="background:#0A3552;color:#FCF8F1">
+      <div style="position:relative;overflow:hidden;min-height:min(80vh,720px);display:flex;align-items:center">
+      <img src="img/escritorio.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 60%;filter:saturate(.55)">
+      <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,53,82,.94) 0%,rgba(10,53,82,.82) 50%,rgba(10,53,82,.5) 100%)"></div>
+      <img src="marca/cauce-sello-fondo.svg" alt="Sello de Cauce · Oficio editorial" class="sello-inicio" style="position:absolute;right:max(clamp(20px,4vw,40px),calc((100vw - 1120px) / 2 + 40px));bottom:clamp(28px,5vw,64px);width:clamp(110px,15vw,200px);height:auto;z-index:1">
+      <div class="inicio-texto" style="position:relative;width:100%;max-width:1120px;margin:0 auto;padding:clamp(56px,8vw,104px) clamp(20px,4vw,40px)"><div style="max-width:820px">
+      <p style="margin:0 0 28px;font:700 13px/1 Lato,sans-serif;letter-spacing:.16em;text-transform:uppercase">Argentina · Uruguay</p>
+      <h1 style="margin:0 0 28px;font:italic 400 clamp(36px,4.6vw,60px)/1.1 var(--serif);letter-spacing:-.012em;text-wrap:pretty">Desde el Río de la Plata,<br>damos <span style="color:#D9744C;font-weight:600">cauce</span> a tus palabras</h1>
+      <p style="margin:0 0 40px;font:400 19px/1.6 Lato,sans-serif">Corrección, edición e informes de lectura.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px">
+        <a class="h7" href="#contacto" style="background:#C0603A;color:#FCF8F1;font:700 16px/1 Lato,sans-serif;letter-spacing:.02em;padding:18px 28px;text-decoration:none;border:2px solid #C0603A">Contanos tu proyecto</a>
+        <a class="h8" href="#servicios" style="color:#FCF8F1;font:700 16px/1 Lato,sans-serif;letter-spacing:.02em;padding:18px 28px;text-decoration:none;border:2px solid rgba(252,248,241,.7)">Conocé nuestros servicios</a>
+      </div>
+      </div></div>
+    </div>
+</section>
+
+<section id="servicios" style="background:#FCF8F1;padding:clamp(72px,9vw,120px) 0">
+  <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px)">
+    <h2 style="margin:0 0 12px;font:500 clamp(36px,4.6vw,56px)/1.08 var(--serif);color:#0D4C77;letter-spacing:-.01em">Servicios</h2>
+    <p style="margin:0 0 48px;font:italic 400 clamp(20px,2.2vw,24px)/1.4 var(--serif);color:#0D4C77">Cada texto pide un trabajo distinto. Elegí por dónde empezar.</p>
+    <div style="border-bottom:1px solid rgba(13,76,119,.22)">
+
+      <div style="border-top:1px solid rgba(13,76,119,.22)">
+        <button class="h9" type="button" data-acc="0" aria-controls="acc-0" aria-expanded="true" style="width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) 28px;gap:clamp(12px,2vw,22px);align-items:center;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;color:#0D4C77">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#56734A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6h22l8 8v28H10z"></path><path d="M32 6v8h8M17 28l5 5 10-11"></path></svg>
+          <span style="font:500 clamp(22px,2.6vw,30px)/1.2 var(--serif)">Corrección de textos</span>
+          <span style="font:300 32px/1 Lato,sans-serif;text-align:center" class="acc-signo" aria-hidden="true">–</span>
+        </button>
+        <div id="acc-0" style="padding:0 0 48px clamp(0px,6vw,62px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 56px">
+            <div>
+              <h3 style="margin:0 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué es?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Es una corrección integral que incluye revisiones ortotipográficas y de estilo: ortografía, puntuación, correlación verbal, sintaxis, concordancias, coherencia y cohesión, adecuación a registro y género discursivo, y recomendaciones de forma y contenido.</p>
+              <p style="margin:0 0 12px;max-width:62ch">También nos encargamos de las normas de citación y pautas de estilo o presentación solicitadas.</p>
+              <h3 style="margin:28px 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Cómo saber si tu texto está listo para corregir?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Para que podamos comenzar con el trabajo, deben estar resueltos todos los cambios o agregados de texto pendientes.</p>
+              <p style="margin:0;max-width:62ch">Es decir, necesitamos que el texto no vaya a sufrir modificaciones posteriores.</p>
+            </div>
+            <div style="align-self:start;border-top:1px solid #0D4C77;padding-top:20px">
+              <p style="margin:0 0 10px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Nuestra premisa es valorar el texto y a quien escribe. Por eso, no hacemos modificaciones en el estilo de escritura o en el contenido.</p>
+              <p style="margin:0 0 24px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">El objetivo es que tu mensaje llegue lo más claro posible.</p>
+              <a class="h10" href="#contacto" style="font:700 15px/1 Lato,sans-serif;letter-spacing:.02em;color:#C0603A;text-decoration:none;text-underline-offset:4px">Consultá por este servicio</a>
+            </div>
+          </div>
+      </div>
+
+      <div style="border-top:1px solid rgba(13,76,119,.22)">
+        <button class="h11" type="button" data-acc="1" aria-controls="acc-1" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) 28px;gap:clamp(12px,2vw,22px);align-items:center;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;color:#0D4C77">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#56734A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 38l2-8L32 10l6 6-20 20z"></path><path d="M28 14l6 6M10 38l8-2"></path></svg>
+          <span style="font:500 clamp(22px,2.6vw,30px)/1.2 var(--serif)">Acompañamiento personalizado en escritura</span>
+          <span style="font:300 32px/1 Lato,sans-serif;text-align:center" class="acc-signo" aria-hidden="true">+</span>
+        </button>
+        <div id="acc-1" hidden style="padding:0 0 48px clamp(0px,6vw,62px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 56px">
+            <div>
+              <h3 style="margin:0 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué es?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Se trata de un trabajo personalizado en el que te acompañamos y asesoramos en tu proceso de escritura.</p>
+              <p style="margin:0 0 12px;max-width:62ch">Te ayudamos a organizar las ideas, evaluamos la estructura, te damos estrategias para avanzar con la redacción y sugerencias constructivas para enriquecer el texto.</p>
+              <h3 style="margin:28px 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Cómo sé si necesito acompañamiento para mi texto?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Si estás escribiendo y te cuesta organizarte o avanzar, o sentís que no sabés cómo seguir, te ayudamos a ordenar y redactar tus ideas.</p>
+              <p style="margin:0;max-width:62ch">Nuestro plan es guiarte tanto a nivel semántico como sintáctico, brindándote herramientas lingüísticas y propuestas claras para avanzar.</p>
+            </div>
+            <div style="align-self:start;border-top:1px solid #0D4C77;padding-top:20px">
+              <p style="margin:0 0 10px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Escribir bien implica comunicar bien, y ese camino no hace falta recorrerlo en soledad.</p>
+              <p style="margin:0 0 24px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Nuestro trabajo es brindarte las herramientas para lograrlo.</p>
+              <a class="h12" href="#contacto" style="font:700 15px/1 Lato,sans-serif;letter-spacing:.02em;color:#C0603A;text-decoration:none;text-underline-offset:4px">Consultá por este servicio</a>
+            </div>
+          </div>
+      </div>
+
+      <div style="border-top:1px solid rgba(13,76,119,.22)">
+        <button class="h13" type="button" data-acc="2" aria-controls="acc-2" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) 28px;gap:clamp(12px,2vw,22px);align-items:center;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;color:#0D4C77">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#56734A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h22v26H8zM14 18h10M14 24h10"></path><circle cx="34" cy="32" r="6"></circle><path d="M38.5 36.5L44 42"></path></svg>
+          <span style="font:500 clamp(22px,2.6vw,30px)/1.2 var(--serif)">Informes de lectura</span>
+          <span style="font:300 32px/1 Lato,sans-serif;text-align:center" class="acc-signo" aria-hidden="true">+</span>
+        </button>
+        <div id="acc-2" hidden style="padding:0 0 48px clamp(0px,6vw,62px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 56px">
+            <div>
+              <h3 style="margin:0 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué es?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Un informe de lectura es un documento escrito que plasma el análisis crítico y en profundidad de una obra.</p>
+              <p style="margin:0 0 12px;max-width:62ch">Este se lleva a cabo a través de una lectura profesional que tiene como finalidad una revisión narrativa y literaria, para obras de ficción, o una revisión estructural y funcional, para obras de no ficción.</p>
+              <h3 style="margin:28px 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Para qué sirve una mirada profesional?</h3>
+              <p style="margin:0;max-width:62ch">Si querés enviar un manuscrito a una editorial o prepararlo para publicar por tu cuenta, podemos identificar qué partes de la obra se pueden potenciar, y cuáles es preferible evitar o reformular. La lectura profesional siempre ayuda a que el texto comunique mejor.</p>
+            </div>
+            <div style="align-self:start;border-top:1px solid #0D4C77;padding-top:20px">
+              <p style="margin:0 0 10px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Te ofrecemos un análisis atento con foco en la recepción del texto: claridad, estructura, ritmo y potencial de llegada a quien lee.</p>
+              <p style="margin:0 0 24px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Una lectura desde afuera para tu texto también forma parte del proceso de escritura.</p>
+              <a class="h14" href="#contacto" style="font:700 15px/1 Lato,sans-serif;letter-spacing:.02em;color:#C0603A;text-decoration:none;text-underline-offset:4px">Consultá por este servicio</a>
+            </div>
+          </div>
+      </div>
+
+      <div style="border-top:1px solid rgba(13,76,119,.22)">
+        <button class="h15" type="button" data-acc="3" aria-controls="acc-3" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) 28px;gap:clamp(12px,2vw,22px);align-items:center;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;color:#0D4C77">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#56734A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12c-4-3-10-4-16-3v27c6-1 12 0 16 3 4-3 10-4 16-3V9c-6-1-12 0-16 3z"></path><path d="M24 12v27"></path></svg>
+          <span style="font:500 clamp(22px,2.6vw,30px)/1.2 var(--serif)">Edición</span>
+          <span style="font:300 32px/1 Lato,sans-serif;text-align:center" class="acc-signo" aria-hidden="true">+</span>
+        </button>
+        <div id="acc-3" hidden style="padding:0 0 48px clamp(0px,6vw,62px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 56px">
+            <div>
+              <h3 style="margin:0 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué es?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">La edición trabaja sobre la estructura y el contenido de un texto, no sobre su forma final.</p>
+              <p style="margin:0 0 12px;max-width:62ch">Implica reorganizar, ampliar lo que tiene potencial, precisar lo que se dice y, cuando hace falta, reescribir, agregar o sacar información, en diálogo constante con quien escribe.</p>
+              <h3 style="margin:28px 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Cómo saber si tu texto necesita edición?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Si ya tenés un borrador, pero sentís que algo no cierra del todo en la estructura, el argumento o el desarrollo de las ideas, la edición trabaja ese nivel, antes de pasar a la corrección.</p>
+              <p style="margin:0;max-width:62ch">Es el paso indicado mientras el texto todavía puede cambiar de forma.</p>
+            </div>
+            <div style="align-self:start;border-top:1px solid #0D4C77;padding-top:20px">
+              <p style="margin:0 0 10px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Editar no es imponer una forma: es ayudar a que el texto diga mejor lo que ya quiere decir. Nada de lo que proponemos se resuelve sin tu mirada.</p>
+              <p style="margin:0 0 24px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Nuestro trabajo termina cuando el texto es, más que nunca, tuyo.</p>
+              <a class="h16" href="#contacto" style="font:700 15px/1 Lato,sans-serif;letter-spacing:.02em;color:#C0603A;text-decoration:none;text-underline-offset:4px">Consultá por este servicio</a>
+            </div>
+          </div>
+      </div>
+
+      <div style="border-top:1px solid rgba(13,76,119,.22)">
+        <button class="h17" type="button" data-acc="4" aria-controls="acc-4" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) 28px;gap:clamp(12px,2vw,22px);align-items:center;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;color:#0D4C77">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#56734A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="5" width="24" height="38" rx="3"></rect><path d="M20 12h8M18 20h12M18 26h12M18 32h7"></path></svg>
+          <span style="font:500 clamp(22px,2.6vw,30px)/1.2 var(--serif)">Publicación en Amazon KDP</span>
+          <span style="font:300 32px/1 Lato,sans-serif;text-align:center" class="acc-signo" aria-hidden="true">+</span>
+        </button>
+        <div id="acc-4" hidden style="padding:0 0 48px clamp(0px,6vw,62px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 56px">
+            <div>
+              <h3 style="margin:0 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué es?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Es un servicio integral para autores que quieren publicar su libro en Amazon KDP, pero no quieren ocuparse de la parte técnica del proceso.</p>
+              <p style="margin:0 0 12px;max-width:62ch">Te brindamos el acompañamiento y la gestión que necesitás para tener tu <i>ebook</i>.</p>
+              <h3 style="margin:28px 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué incluye?</h3>
+              <ul style="margin:0;padding-left:20px;max-width:62ch"><li>Creación y configuración de la cuenta KDP.</li><li>Maquetación.</li><li>Adaptación al formato requerido.</li><li>Carga de portada y datos del libro.</li><li>Configuración de descripción, categorías, palabras clave, precio y previsualización.</li><li>Publicación del libro en la plataforma.</li></ul>
+            </div>
+            <div style="align-self:start;border-top:1px solid #0D4C77;padding-top:20px">
+              <p style="margin:0 0 10px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Recibí tu <span style="font-style:normal">ebook</span> preparado y publicado en Amazon KDP, listo para ponerse a la venta.</p>
+              <p style="margin:0 0 24px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Vos te ocupás de escribir; nosotras, de que tu libro llegue a quien lo busca, sin que la tecnología se interponga en el camino.</p>
+              <a class="h18" href="#contacto" style="font:700 15px/1 Lato,sans-serif;letter-spacing:.02em;color:#C0603A;text-decoration:none;text-underline-offset:4px">Consultá por este servicio</a>
+            </div>
+          </div>
+      </div>
+
+      <div style="border-top:1px solid rgba(13,76,119,.22)">
+        <button class="h19" type="button" data-acc="5" aria-controls="acc-5" aria-expanded="false" style="width:100%;display:grid;grid-template-columns:40px minmax(0,1fr) 28px;gap:clamp(12px,2vw,22px);align-items:center;padding:24px 0;background:none;border:0;cursor:pointer;text-align:left;color:#0D4C77">
+          <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="#56734A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18l20-9 20 9-20 9z"></path><path d="M12 22v10c4 5 20 5 24 0V22M44 18v12"></path></svg>
+          <span style="font:500 clamp(22px,2.6vw,30px)/1.2 var(--serif)">Apoyo integral en redacción académica</span>
+          <span style="font:300 32px/1 Lato,sans-serif;text-align:center" class="acc-signo" aria-hidden="true">+</span>
+        </button>
+        <div id="acc-5" hidden style="padding:0 0 48px clamp(0px,6vw,62px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 56px">
+            <div>
+              <h3 style="margin:0 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué es?</h3>
+              <p style="margin:0 0 12px;max-width:62ch">Es un servicio pensado para todo tipo de textos académicos: monografías, trabajos finales de grado, tesinas, tesis de todos los niveles, <i>papers</i> y artículos para revistas científicas.</p>
+              <p style="margin:0 0 12px;max-width:62ch">Te acompañamos en las distintas etapas de tu trabajo, desde la redacción hasta que esté listo para entregar o publicar. Cada servicio puede contratarse por separado.</p>
+              <h3 style="margin:28px 0 6px;font:italic 500 21px/1.3 var(--serif);color:#0D4C77">¿Qué incluye?</h3>
+              <ul style="margin:0;padding-left:20px;max-width:62ch"><li>Acompañamiento personalizado en la redacción.</li><li>Herramientas para adecuar al género académico.</li><li>Corrección final del texto.</li><li>Aplicación de normas de citación y armado de bibliografía.</li><li>Adaptación a pautas de presentación solicitadas.</li><li>Armado de diapositivas para la defensa oral.</li></ul>
+            </div>
+            <div style="align-self:start;border-top:1px solid #0D4C77;padding-top:20px">
+              <p style="margin:0 0 10px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">La escritura académica tiene reglas que, a veces, dificultan el desarrollo de tus ideas.</p>
+              <p style="margin:0 0 24px;font:italic 400 22px/1.45 var(--serif);color:#0D4C77">Nos ocupamos de que tu trabajo cumpla cada norma, para que vos te concentres en lo que importa: el contenido.</p>
+              <a class="h20" href="#contacto" style="font:700 15px/1 Lato,sans-serif;letter-spacing:.02em;color:#C0603A;text-decoration:none;text-underline-offset:4px">Consultá por este servicio</a>
+            </div>
+          </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="tipos" style="background:#F3EADB;padding:clamp(64px,8vw,104px) 0">
+  <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px)">
+    <h2 style="margin:0 0 40px;font:500 clamp(30px,3.6vw,42px)/1.15 var(--serif);color:#0D4C77;letter-spacing:-.01em;">¿Qué textos podés mandarnos?</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:0 40px">
+      <div style="border-top:1px solid rgba(13,76,119,.25);padding:20px 0 28px"><h3 style="margin:0 0 6px;font:500 24px/1.25 var(--serif);color:#0D4C77">Literarios</h3><p style="margin:0;font-size:16px;line-height:1.55">Cuentos, novelas, relatos, crónicas literarias, poesía.</p></div>
+      <div style="border-top:1px solid rgba(13,76,119,.25);padding:20px 0 28px"><h3 style="margin:0 0 6px;font:500 24px/1.25 var(--serif);color:#0D4C77">Periodísticos</h3><p style="margin:0;font-size:16px;line-height:1.55">Crónicas, reseñas, entrevistas, investigaciones, perfiles.</p></div>
+      <div style="border-top:1px solid rgba(13,76,119,.25);padding:20px 0 28px"><h3 style="margin:0 0 6px;font:500 24px/1.25 var(--serif);color:#0D4C77">Académicos</h3><p style="margin:0;font-size:16px;line-height:1.55">Tesis, monografías, ensayos, artículos de investigación, trabajos finales de grado.</p></div>
+      <div style="border-top:1px solid rgba(13,76,119,.25);padding:20px 0 28px"><h3 style="margin:0 0 6px;font:500 24px/1.25 var(--serif);color:#0D4C77">Instructivos</h3><p style="margin:0;font-size:16px;line-height:1.55">Manuales, tutoriales, guías de uso o procedimiento.</p></div>
+      <div style="border-top:1px solid rgba(13,76,119,.25);padding:20px 0 28px"><h3 style="margin:0 0 6px;font:500 24px/1.25 var(--serif);color:#0D4C77">Administrativos</h3><p style="margin:0;font-size:16px;line-height:1.55">Comunicados internos, correspondencia formal a clientes e instituciones, cartas de presentación, <i>currículum vitae</i>, LinkedIn.</p></div>
+      <div style="border-top:1px solid rgba(13,76,119,.25);padding:20px 0 28px"><h3 style="margin:0 0 6px;font:500 24px/1.25 var(--serif);color:#0D4C77">Virtuales</h3><p style="margin:0;font-size:16px;line-height:1.55">Blogs, páginas web, redes sociales.</p></div>
+    </div>
+  </div>
+</section>
+
+<div style="position:relative;min-height:clamp(340px,44vw,520px);display:grid;place-items:center;text-align:center;padding:48px clamp(20px,4vw,40px);overflow:hidden;background:#0A3552">
+  <img src="img/foto-libros.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.6)">
+  <div style="position:absolute;inset:0;background:rgba(10,53,82,.72)"></div>
+  <p style="position:relative;margin:0;color:#FCF8F1;font:italic 400 clamp(32px,4.8vw,62px)/1.18 var(--serif);max-width:16em;text-wrap:balance">Escribir bien implica comunicar bien</p>
+</div>
+
+<section id="como" style="background:#FCF8F1;padding:clamp(72px,9vw,120px) 0">
+  <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px)">
+    <h2 style="margin:0 0 64px;font:500 clamp(36px,4.6vw,56px)/1.08 var(--serif);color:#0D4C77;letter-spacing:-.01em">Cómo trabajamos</h2>
+    <ol style="list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:48px 28px">
+      <li style="border-top:1px solid #56734A;padding-top:28px;position:relative"><span style="position:absolute;top:-22px;left:0;width:44px;height:44px;border:1px solid #56734A;border-radius:50%;background:#FCF8F1;display:grid;place-items:center;font:italic 400 21px/1 var(--serif);color:#56734A">1</span><p style="margin:10px 0 0;font-size:18px;line-height:1.5">Nos escribís y charlamos sobre tu texto.</p></li>
+      <li style="border-top:1px solid #56734A;padding-top:28px;position:relative"><span style="position:absolute;top:-22px;left:0;width:44px;height:44px;border:1px solid #56734A;border-radius:50%;background:#FCF8F1;display:grid;place-items:center;font:italic 400 21px/1 var(--serif);color:#56734A">2</span><p style="margin:10px 0 0;font-size:18px;line-height:1.5">Definimos en conjunto qué tipo de servicio necesitás.</p></li>
+      <li style="border-top:1px solid #56734A;padding-top:28px;position:relative"><span style="position:absolute;top:-22px;left:0;width:44px;height:44px;border:1px solid #56734A;border-radius:50%;background:#FCF8F1;display:grid;place-items:center;font:italic 400 21px/1 var(--serif);color:#56734A">3</span><p style="margin:10px 0 0;font-size:18px;line-height:1.5">Te enviamos el presupuesto sin cargo y sin compromiso.</p></li>
+      <li style="border-top:1px solid #56734A;padding-top:28px;position:relative"><span style="position:absolute;top:-22px;left:0;width:44px;height:44px;border:1px solid #56734A;border-radius:50%;background:#FCF8F1;display:grid;place-items:center;font:italic 400 21px/1 var(--serif);color:#56734A">4</span><p style="margin:10px 0 0;font-size:18px;line-height:1.5">Trabajamos en diálogo con vos.</p></li>
+      <li style="border-top:1px solid #56734A;padding-top:28px;position:relative"><span style="position:absolute;top:-22px;left:0;width:44px;height:44px;border:1px solid #56734A;border-radius:50%;background:#FCF8F1;display:grid;place-items:center;font:italic 400 21px/1 var(--serif);color:#56734A">5</span><p style="margin:10px 0 0;font-size:18px;line-height:1.5">Te entregamos el texto listo.</p></li>
+    </ol>
+    <a class="h21" href="#contacto" style="display:inline-block;background:#C0603A;color:#FCF8F1;font:700 16px/1 Lato,sans-serif;letter-spacing:.02em;padding:18px 28px;text-decoration:none">Pedí tu presupuesto</a>
+  </div>
+</section>
+
+<section id="que-es" style="background:#0A3552;color:#FCF8F1;padding:clamp(72px,9vw,120px) 0">
+  <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(40px,6vw,96px);align-items:center">
+    <div>
+      <h2 style="margin:0 0 28px;font:500 clamp(36px,4.6vw,56px)/1.08 var(--serif);letter-spacing:-.01em">Qué es Cauce</h2>
+      <p style="margin:0 0 18px;font-size:18px;max-width:58ch">Cauce es un espacio de servicios editoriales y lingüísticos que nace en las dos orillas del Río de la Plata. Acompañamos textos, autores e ideas en el camino hacia su mejor forma, desde la hoja en blanco hasta la publicación.</p>
+      <p style="margin:0;font-size:18px;max-width:58ch">Como el agua del río que nos une, las palabras también tienen un recorrido. Avanzan, se desbordan y, a veces, necesitan encontrar el cauce que las guíe a retomar su rumbo sin perder fuerza.</p>
+      
+    </div>
+    <div style="position:relative;align-self:stretch;min-height:240px"><img src="marca/cauce-sello-fondo.svg" alt="Sello de Cauce · Oficio editorial" style="position:absolute;inset:0;margin:auto;height:100%;width:auto;max-width:100%;aspect-ratio:1;display:block"></div>
+  </div>
+</section>
+
+<section id="nosotras" style="background:#F3EADB;padding:clamp(72px,9vw,120px) 0">
+  <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px)">
+    <h2 style="margin:0 0 10px;font:500 clamp(36px,4.6vw,56px)/1.08 var(--serif);color:#0D4C77;letter-spacing:-.01em">Nosotras</h2>
+    <p style="margin:0 0 56px;font:italic 400 clamp(22px,2.6vw,28px)/1.3 var(--serif);color:#0D4C77">Dos orillas, un mismo oficio</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:56px clamp(40px,6vw,80px)">
+      <article style="display:flex;flex-direction:column;gap:14px">
+        <div style="display:flex;align-items:flex-end;gap:22px;margin-bottom:8px">
+          <div style="position:relative;width:140px;height:176px;flex:none;border-radius:46% 54% 50% 50% / 42% 44% 56% 58%;overflow:hidden;background:#F3EADB"><img class="foto-persona" src="img/sheila.jpg" alt="Sheila" style="display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.7) sepia(.12) contrast(.94) blur(.3px);mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 46%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 46%,#000 58%,transparent 100%)"><div style="position:absolute;inset:0;background:rgba(13,76,119,.08);mix-blend-mode:multiply"></div></div>
+          <div><h3 style="margin:0 0 10px;font:italic 400 38px/1 var(--serif);color:#0D4C77">Sheila</h3><span style="display:inline-block;background:#DCE7D3;color:#3F5A35;font:700 12px/1 Lato,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px">Montevideo, Uruguay</span></div>
+        </div>
+        <p style="margin:0">Soy escritora y lectora profesional.</p>
+        <p style="margin:0">Me apasionan los libros y la lengua escrita, y me encanta trabajar con los textos desde la hoja en blanco hasta la publicación.</p>
+        <p style="margin:0">Estudié Corrección de Estilo en la Udelar y me he capacitado haciendo talleres y cursos en diversas temáticas del ámbito editorial.</p>
+        <p style="margin:0">En Cauce, hago informes de lectura, acompaño procesos de escritura y me encargo de las gestiones en Amazon KDP. Mi objetivo es que, a través de la claridad y la coherencia, cada proyecto logre su mejor versión.</p>
+      </article>
+      <article style="display:flex;flex-direction:column;gap:14px">
+        <div style="display:flex;align-items:flex-end;gap:22px;margin-bottom:8px">
+          <div style="position:relative;width:140px;height:176px;flex:none;border-radius:46% 54% 50% 50% / 42% 44% 56% 58%;overflow:hidden;background:#F3EADB"><img class="foto-persona" src="img/eli.jpg" alt="Eli" style="display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.7) sepia(.12) contrast(.94) blur(.3px);mix-blend-mode:multiply;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 46%,#000 58%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 46%,#000 58%,transparent 100%)"><div style="position:absolute;inset:0;background:rgba(13,76,119,.08);mix-blend-mode:multiply"></div></div>
+          <div><h3 style="margin:0 0 10px;font:italic 400 38px/1 var(--serif);color:#0D4C77">Eli</h3><span style="display:inline-block;background:#DCE7D3;color:#3F5A35;font:700 12px/1 Lato,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px">Buenos Aires, Argentina</span></div>
+        </div>
+        <p style="margin:0">Soy correctora de textos y acompañante en procesos de escritura.</p>
+        <p style="margin:0">Me mantengo actualizada con capacitaciones profesionales y, siempre que puedo, participo de espacios de lectura y escritura creativa para compartir con otras personas mi interés por la literatura.</p>
+        <p style="margin:0">Mi formación combina la sociología, la corrección de textos y los estudios de género, un recorrido interdisciplinario que guía mi forma de trabajar: sensibilidad por los contenidos y respeto por la voz de quien escribe.</p>
+        <p style="margin:0">En Cauce, hago corrección de todo tipo de textos y acompañamiento integral para producciones académicas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div style="position:relative;min-height:clamp(340px,44vw,520px);display:grid;place-items:center;text-align:center;padding:48px clamp(20px,4vw,40px);overflow:hidden;background:#0A3552">
+  <img src="img/cuadernos.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:saturate(.55)">
+  <div style="position:absolute;inset:0;background:rgba(10,53,82,.74)"></div>
+  <p style="position:relative;margin:0;color:#FCF8F1;font:italic 400 clamp(32px,4.8vw,62px)/1.18 var(--serif);max-width:16em;text-wrap:balance">Nuestro trabajo termina cuando el texto es, más que nunca, tuyo</p>
+</div>
+
+<section id="contacto" style="background:#FCF8F1;padding:clamp(72px,9vw,120px) 0">
+  <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:56px clamp(40px,6vw,96px);align-items:start">
+    <div>
+      <h2 style="margin:0 0 10px;font:500 clamp(36px,4.6vw,56px)/1.08 var(--serif);color:#0D4C77;letter-spacing:-.01em">Contacto</h2>
+      <p style="margin:0 0 28px;font:italic 400 clamp(22px,2.6vw,28px)/1.3 var(--serif);color:#0D4C77">Contanos tu proyecto</p>
+      <p style="margin:0 0 32px;font-size:16px">Te enviamos el presupuesto <span class="corte-movil">sin cargo y sin compromiso.</span></p>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px">
+        <a class="h22" href="https://wa.me/5491176755327" target="_blank" rel="noopener" style="background:#C0603A;color:#FCF8F1;font:700 16px/1 Lato,sans-serif;letter-spacing:.02em;padding:18px 28px;text-decoration:none">Escribinos</a>
+      </div>
+      <p style="margin:40px 0 0;padding-top:20px;border-top:1px solid #56734A;max-width:100%;display:flex;gap:10px;align-items:baseline;font:400 15px/1.5 Lato,sans-serif;color:#3F5A35"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;position:relative;top:3px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Horario de atención: de 10 a 20 h <span class="corte-movil">(hora Argentina/Uruguay)</span></span></p>
+    </div>
+    <ul style="list-style:none;margin:0;padding:0;border-bottom:1px solid rgba(13,76,119,.22)">
+      <li style="display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid rgba(13,76,119,.22)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg><a class="h23" href="mailto:cauce.oficioeditorial@gmail.com" style="color:#20242B;text-decoration:none;word-break:break-all">cauce.oficioeditorial@gmail.com</a></li>
+      <li style="display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid rgba(13,76,119,.22)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19z"></path><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2.2-1-1 .9a5 5 0 01-2.6-2.6l.9-1-1-2.2z"></path></svg><a class="h24" href="https://wa.me/5491176755327" target="_blank" rel="noopener" style="color:#20242B;text-decoration:none">+54 11 7675-5327</a></li>
+      <li style="display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid rgba(13,76,119,.22)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8"></circle></svg><a class="h25" href="https://instagram.com/cauce.oficioeditorial" target="_blank" rel="noopener" style="color:#20242B;text-decoration:none">@cauce.oficioeditorial</a></li>
+      <li style="display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid rgba(13,76,119,.22)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg><a class="h26" href="https://www.facebook.com/cauce.oficioeditorial" target="_blank" rel="noopener" style="color:#20242B;text-decoration:none;word-break:break-all">facebook.com/cauce.oficioeditorial</a></li>
+      <li style="display:flex;align-items:center;gap:16px;padding:16px 0;border-top:1px solid rgba(13,76,119,.22)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#56734A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10v7M8 7v.01M12 17v-7M12 13a3 3 0 016 0v4"></path></svg><a class="h27" href="https://www.linkedin.com/company/cauce-oficioeditorial" target="_blank" rel="noopener" style="color:#20242B;text-decoration:none;word-break:break-all">linkedin.com/company/cauce-oficioeditorial</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer id="privacidad" style="background:#0A3552;color:#FCF8F1;padding:32px 0">
+  <div style="max-width:1120px;margin:0 auto;padding:0 clamp(20px,4vw,40px)">
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px 32px">
+      <p style="margin:0;font:400 14px/1.6 Lato,sans-serif">© 2026 Cauce · Oficio editorial. Los textos que nos envían son confidenciales y siguen siendo de sus autores.</p>
+      <button class="h28" type="button" id="btn-priv" aria-controls="priv" aria-expanded="false" style="background:none;border:0;padding:0;cursor:pointer;color:#FCF8F1;font:400 14px/1 Lato,sans-serif;text-decoration:underline;text-underline-offset:4px">Política de privacidad</button>
+    </div>
+    <div id="priv" hidden style="max-width:70ch;margin-top:20px;font:400 14px/1.6 Lato,sans-serif">
+        <h4 style="font:700 14px/1.6 Lato,sans-serif;margin:16px 0 2px">Quiénes somos</h4><p style="margin:0 0 6px">Cauce es un emprendimiento de servicios editoriales. Contacto: cauce.oficioeditorial@gmail.com.</p>
+        <h4 style="font:700 14px/1.6 Lato,sans-serif;margin:16px 0 2px">Qué datos recibimos y para qué</h4><p style="margin:0 0 6px">Tu nombre, tu mail, tu número de teléfono (si nos escribís por WhatsApp) y los textos o archivos que nos envíes al consultar o contratar. Los usamos solo para responder consultas, presupuestar y prestar el servicio.</p>
+        <h4 style="font:700 14px/1.6 Lato,sans-serif;margin:16px 0 2px">Confidencialidad</h4><p style="margin:0 0 6px">No vendemos ni cedemos tus datos ni tus textos a terceros. Los conservamos mientras sea necesario para prestar el servicio y podés pedirnos que los eliminemos.</p>
+        <h4 style="font:700 14px/1.6 Lato,sans-serif;margin:16px 0 2px">Tus derechos</h4><p style="margin:0 0 6px">Podés acceder a tus datos, rectificarlos o suprimirlos escribiéndonos al mail. En Argentina, rige la Ley 25.326 y la Agencia de Acceso a la Información Pública (AAIP) atiende las denuncias y reclamos por incumplimientos. En Uruguay, rige la Ley 18.331 y el organismo de control es la Unidad Reguladora y de Control de Datos Personales (URCDP).</p>
+        <h4 style="font:700 14px/1.6 Lato,sans-serif;margin:16px 0 2px">Cookies</h4><p style="margin:0 0 6px">Este sitio no utiliza cookies propias ni herramientas de analítica.</p>
+        <h4 style="font:700 14px/1.6 Lato,sans-serif;margin:16px 0 2px">Enlaces a otros sitios</h4><p style="margin:0 0 6px">Los enlaces a WhatsApp, Instagram, Facebook y LinkedIn llevan a servicios de terceros, que tienen sus propias políticas de privacidad.</p>
+        <p style="margin:0">Última actualización: noviembre de 2026.</p>
+      </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var hdr=document.getElementById('hdr'),esp=document.getElementById('hdr-esp');
+  function medir(){esp.style.height=hdr.getBoundingClientRect().height+'px';}
+  medir(); if('ResizeObserver' in window){new ResizeObserver(medir).observe(hdr);} addEventListener('resize',medir);
+  // acordeón de servicios: uno abierto por vez
+  var bts=document.querySelectorAll('[data-acc]');
+  bts.forEach(function(b){b.addEventListener('click',function(){
+    var abrir=b.getAttribute('aria-expanded')!=='true';
+    bts.forEach(function(o){var p=document.getElementById(o.getAttribute('aria-controls'));
+      var on=(o===b)&&abrir; o.setAttribute('aria-expanded',on); p.hidden=!on; o.querySelector('.acc-signo').textContent=on?'–':'+';});
+  });});
+
+  // menú del celular
+  var bm=document.getElementById('btn-menu'),ml=document.getElementById('menu-links');
+  function menu(on){ml.classList.toggle('abierto',on);bm.setAttribute('aria-expanded',on);bm.setAttribute('aria-label',on?'Cerrar menú':'Abrir menú');}
+  bm.addEventListener('click',function(){menu(!ml.classList.contains('abierto'));});
+  ml.addEventListener('click',function(e){if(e.target.closest('a'))menu(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ml.classList.contains('abierto')){menu(false);bm.focus();}});
+  addEventListener('resize',function(){if(innerWidth>860)menu(false);});
+  // política de privacidad
+  var bp=document.getElementById('btn-priv'),pv=document.getElementById('priv');
+  bp.addEventListener('click',function(){var on=pv.hidden; pv.hidden=!on; bp.setAttribute('aria-expanded',on);});
+  // enlaces internos con el desplazamiento justo bajo el menú fijo
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a)return;
+    var id=a.getAttribute('href').slice(1), el=document.getElementById(id); if(!el)return;
+    e.preventDefault();
+    var top=id==='top'?0:el.getBoundingClientRect().top+scrollY-hdr.getBoundingClientRect().height-12;
+    scrollTo({top:top,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+    history.replaceState(null,'','#'+id);
+  });
+  // hilo de recorrido: la onda que acompaña la lectura
+  var hilo=document.getElementById('hilo'),linea=document.getElementById('hilo-linea'),svg=hilo.querySelector('svg'),path=svg.querySelector('path');
+  var amp=0,ultY=scrollY,raf=null,dt=null,draf=null,quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function dibujar(){
+    raf=null;
+    var vw=innerWidth,vh=innerHeight,d=document.documentElement,max=d.scrollHeight-vh;
+    var prog=max>0?scrollY/max:0,left=Math.max(12,Math.round((vw-1120)/2-16));
+    linea.style.left=left+'px'; svg.style.left=(left-8)+'px'; svg.setAttribute('height',vh);
+    var H=vh*prog,A=3.5*(0.15+0.85*(quieto?0:amp)),wl=140,p='M8 0';
+    for(var y=6;y<=H;y+=6)p+=' L'+(8+A*Math.sin(((y+scrollY*0.6)/wl)*Math.PI*2)).toFixed(2)+' '+y;
+    path.setAttribute('d',p);
+  }
+  function pedir(){if(!raf)raf=requestAnimationFrame(dibujar);}
+  function calmar(){clearTimeout(dt);cancelAnimationFrame(draf);
+    dt=setTimeout(function paso(){amp=Math.max(0,amp-0.04);pedir();if(amp>0)draf=requestAnimationFrame(paso);},250);}
+  addEventListener('scroll',function(){if(scrollY!==ultY){amp=1;ultY=scrollY;calmar();}pedir();},{passive:true});
+  addEventListener('resize',pedir); pedir();
+})();
+</script>
+</body>
+</html>
